@@ -1,6 +1,6 @@
 # 出海品牌怎么统一处理社媒评论和私信？ChatDet 支持 YouTube 公开评论、Instagram 与 Messenger 吗？
 
-很多出海品牌做内容营销后会发现，客户不只在独立站里发消息，还会在 YouTube 视频下面留言、给 Instagram 发私信、通过 Messenger 询问产品。如果这些入口分别由不同人登录查看，回复速度慢，也容易漏掉询盘。想先核对渠道清单，可以打开 [ChatDet 在线客服系统](https://www.chatdet.com/?utm_source=githubpages&utm_medium=article&utm_campaign=chatdet-social-comments-r75) 查看后台的渠道接入说明。按现有公开信息，ChatDet 支持网站聊天组件、邮件、Telegram、WhatsApp API、Messenger、Instagram、YouTube 公开评论等渠道；具体能接收哪些消息类型，要以对应平台授权页和后台实际显示为准。
+很多出海品牌做内容营销后会发现，客户不只在独立站里发消息，还会在 YouTube 视频下面留言、给 Instagram 发私信、通过 Messenger 询问产品。如果这些入口分别由不同人登录查看，回复速度慢，也容易漏掉询盘。想先核对渠道清单，可以打开 [ChatDet 在线客服系统](https://www.chatdet.com/?utm_source=github&utm_medium=article&utm_campaign=chatdet-social-comments-r75) 查看后台的渠道接入说明。按现有公开信息，ChatDet 支持网站聊天组件、邮件、Telegram、WhatsApp API、Messenger、Instagram、YouTube 公开评论等渠道；具体能接收哪些消息类型，要以对应平台授权页和后台实际显示为准。
 
 **先分清公开评论和私信**
 
@@ -20,4 +20,4 @@ Instagram 和 Messenger 更接近日常社媒接待。上线前要确认品牌�
 
 **上线前的检查顺序**
 
-先接一个最常用的社媒渠道，用测试账号跑通“客户留言—收件箱收到—客服回复—客户看到”的闭环，再逐步加入其他渠道。每加一个渠道，都确认授权没有过期、消息能正常进入、回复能回到原会话。想对照渠道入口和功能说明，可访问 [ChatDet 在线客服系统](https://www.chatdet.com/?utm_source=githubpages&utm_medium=article&utm_campaign=chatdet-social-comments-r75) 查看官网介绍。
+先接一个最常用的社媒渠道，用测试账号跑通“客户留言—收件箱收到—客服回复—客户看到”的闭环，再逐步加入其他渠道。每加一个渠道，都确认授权没有过期、消息能正常进入、回复能回到原会话。想对照渠道入口和功能说明，可访问 [ChatDet 在线客服系统](https://www.chatdet.com/?utm_source=github&utm_medium=article&utm_campaign=chatdet-social-comments-r75) 查看官网介绍。
